@@ -279,6 +279,27 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
 .product-card p { font-size: 1rem; line-height: 1.7; overflow-wrap: anywhere; }
 @media (max-width:600px) { .portfolio-nav a { font-size: .8rem; } .product-card { padding: 1.25rem; } }
 
+/* BBC 365 continuity: midnight slate, blush and metallic rose-gold. */
+:root { --bbc-navy: #1A2E48; --bbc-slate: #243B5A; --bbc-gold: #E8C089; --bbc-metal: #E7B8A5; }
+.hero { background-color:#10182f; background-image:radial-gradient(ellipse at 82% 18%,rgba(217,143,164,.25),transparent 50%),radial-gradient(ellipse at 20% 86%,rgba(200,36,118,.21),transparent 58%),linear-gradient(155deg,rgba(16,24,47,.94) 0%,rgba(36,59,90,.88) 36%,rgba(68,36,62,.88) 67%,rgba(77,16,42,.91) 100%),url("data:image/svg+xml,%3Csvg width='300' height='300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.08' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E"); }
+.brand-story { font-size:.8em; color:#F1DCCB; }
+.btn-platform { display:inline-flex; align-items:center; justify-content:center; gap:.65rem; background:linear-gradient(135deg,#D98FA4 0%,#E7B8A5 52%,#E8C089 100%); border:1px solid #E7B8A5; color:#132238; font-weight:600; padding:1.05rem 2.4rem; border-radius:2px; font-size:.88rem; letter-spacing:.08em; text-transform:uppercase; box-shadow:0 10px 30px rgba(183,110,121,.22); transition:transform .25s,box-shadow .25s; }
+.btn-platform:hover { color:#132238; transform:translateY(-2px); box-shadow:0 12px 34px rgba(231,184,165,.3); }
+.blueprint { background:radial-gradient(ellipse at 12% 0%,rgba(217,143,164,.17),transparent 47%),radial-gradient(ellipse at 90% 75%,rgba(200,169,106,.13),transparent 42%),linear-gradient(145deg,#10182f 0%,#1A2E48 42%,#243B5A 64%,#4D102A 100%); }
+.blueprint-story { font-family:'Cormorant Garamond',serif; font-size:clamp(1.6rem,3vw,2.35rem); color:var(--bbc-metal); line-height:1.25; margin:-.4rem auto 1.5rem; }
+.blueprint-intro,.blueprint-specialized { max-width:760px; margin:0 auto 1.8rem; color:var(--readable-body); }
+.door-grid { max-width:1240px; margin:2rem auto 1.8rem; }
+.door { flex:1 1 190px; min-width:0; max-width:240px; background:linear-gradient(145deg,rgba(255,249,252,.08),rgba(183,110,121,.05)); border-color:rgba(231,184,165,.48); }
+.door h4 { color:#F2C6D5; }
+.door p { color:#F4E9EF; font-size:.93rem; }
+.blueprint-specialized { font-size:.93rem; }
+.blueprint-method { letter-spacing:.1em; font-size:.8rem; font-weight:600; color:#FFF9FC; margin:2rem 0 1rem; }
+.blueprint-method span { color:var(--bbc-gold); padding:0 .22rem; }
+.architect { color:var(--readable-body); margin:0 0 1.6rem; }
+.architect strong { color:var(--bbc-metal); font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:600; }
+.blueprint-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+@media(max-width:980px){.door-grid { flex-direction:row; align-items:stretch; } .door { max-width:none; }}
+@media(max-width:600px){.door-grid { display:grid; grid-template-columns:1fr; } .door { width:100%; } .hero-ctas,.blueprint-actions { align-items:stretch; flex-direction:column; } .hero-ctas a,.blueprint-actions a { text-align:center; } .blueprint-method { letter-spacing:.03em; }}
 </style>
 </head>
 <body>
@@ -300,10 +321,11 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
     <h1>Heather<br><em>Nash</em></h1>
     <p class="hero-lead">When there's a barrier, we build bridges.</p>
     <p class="hero-lead">Modular technology. Interoperable systems. Connected solutions.</p>
-    <div class="hero-tagline">Bridging Purpose. Building Possibilities.</div>
+    <div class="hero-tagline">Bridging Purpose. Building Possibilities.<br><span class="brand-story">Building Bridges. Building Blueprints.</span></div>
     <div class="hero-ctas">
       <a href="#founder" class="btn-primary">Meet the Founder</a>
       <a href="#ecosystem" class="btn-secondary">Explore the Work</a>
+      <a href="https://buildmyblueprintbbc.com/" class="btn-platform">Unlock My Blueprint <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </header>
@@ -492,16 +514,24 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
 </section>
 
 <section class="blueprint" id="blueprint">
-  <div class="section-label" style="color: var(--rose-gold);">Build My Blueprint™</div>
+  <div class="section-label">Build My Blueprint™ · A BBC 365 Ecosystem</div>
   <h2>Welcome to Build My Blueprint™</h2>
+  <p class="blueprint-story">A bridge between where you are and what comes next.</p>
   <p class="lead">Which door can we help you choose?</p>
-  <p style="max-width: 640px; margin: 0 auto 2rem; color: var(--champagne);">No Wrong Door. There is no incorrect starting point. The work begins with what you actually need.</p>
+  <p class="blueprint-intro">No Wrong Door. One connected platform. Different experiences. Built around the roles you carry in real life. Your Blueprint brings your goals, next steps, resources and progress into modular, interoperable experiences designed to work alongside existing services.</p>
   <div class="door-grid">
-    <div class="door"><h4>Individuals</h4><p>Personal pathways and capabilities.</p></div>
-    <div class="door"><h4>Families</h4><p>Connected tools for family needs.</p></div>
-    <div class="door"><h4>Employers</h4><p>Workforce and operational infrastructure.</p></div>
-    <div class="door"><h4>Strategic Partners</h4><p>Collaboration and shared development.</p></div>
-    <div class="door"><h4>Community</h4><p>Nonprofit and public-serving organizations.</p></div>
+    <div class="door"><h4>Individuals</h4><p>Organize personal goals, education, career pathways, health information, benefits and documents.</p></div>
+    <div class="door"><h4>Families</h4><p>Connect household organization, family learning, emergency preparedness and family resources.</p></div>
+    <div class="door"><h4>Employers &amp; Workforce</h4><p>Connect employee development, benefits, training, credentials and workforce operations.</p></div>
+    <div class="door"><h4>Strategic Partners</h4><p>Bring your expertise, services and opportunities to the people and organizations that need them.</p></div>
+    <div class="door"><h4>Community</h4><p>Discover local resources, services and opportunities, and connect people to community support.</p></div>
+  </div>
+  <p class="blueprint-specialized">Specialized pathways include Arkansas PRRR, emergency management and A Path Forward, with access based on your role and participating organizations.</p>
+  <div class="blueprint-method" aria-label="Learn, do, track, get help">LEARN <span>→</span> DO <span>→</span> TRACK <span>→</span> GET HELP</div>
+  <p class="architect">Your life. Your work. Your people. Your Blueprint.<br><strong>You are the architect.</strong></p>
+  <div class="blueprint-actions">
+    <a class="btn-platform" href="https://buildmyblueprintbbc.com/">Unlock My Blueprint <span aria-hidden="true">→</span></a>
+    <a class="btn-secondary" href="https://buildmyblueprintbbc.com/login">Already a member? Sign in</a>
   </div>
 </section>
 
@@ -540,7 +570,7 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
     <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
       <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Existing Members</h4>
       <p style="font-size: 0.92rem; color: #333;">Access the platforms you already use.</p>
-      <a href="#" style="display: inline-block; margin-top: 0.8rem; color: var(--burgundy); font-weight: 600;">Platform Login</a>
+      <a href="https://buildmyblueprintbbc.com/login" style="display: inline-block; margin-top: 0.8rem; color: var(--burgundy); font-weight: 600;">Platform Login</a>
     </div>
     <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
       <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Request a Demonstration</h4>
