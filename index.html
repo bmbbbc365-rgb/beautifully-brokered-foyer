@@ -300,9 +300,9 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
 .blueprint-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
 @media(max-width:980px){.door-grid { flex-direction:row; align-items:stretch; } .door { max-width:none; }}
 @media(max-width:600px){.door-grid { display:grid; grid-template-columns:1fr; } .door { width:100%; } .hero-ctas,.blueprint-actions { align-items:stretch; flex-direction:column; } .hero-ctas a,.blueprint-actions a { text-align:center; } .blueprint-method { letter-spacing:.03em; }}
-/* Trim the portrait's black letterboxing; preserve the complete branded frame. */
-.founder-photo { position:relative; aspect-ratio:1008 / 1469; overflow:hidden; border-radius:6px; border:1px solid rgba(183,110,121,.4); box-shadow:0 30px 80px rgba(0,0,0,.35); }
-.founder-photo img { display:block; position:absolute; top:-15.59%; left:0; width:100%; height:auto; max-width:none; }
+/* Preserve the complete portrait and its branded frame. */
+.founder-photo { position:relative; aspect-ratio:1024 / 1536; overflow:hidden; border-radius:6px; border:1px solid rgba(183,110,121,.4); box-shadow:0 30px 80px rgba(0,0,0,.35); }
+.founder-photo img { display:block; position:static; width:100%; height:auto; max-width:100%; }
 
 /* Beautifully Brokered editorial identity — exact approved marble artwork. */
 :root { --ink:#100f20; --wine:#57172f; --plum:#3e2039; --pearl:#fff9f7; --pink-stone:#f5dbe3; --metal:#e8b9a0; --gold:#d5aa83; }
@@ -508,7 +508,7 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
       </div>
     </div>
     <div class="founder-photo">
-      <img src="founder-portrait.jpg" alt="Heather Nash, Founder & CEO of Beautifully Brokered">
+      <img src="founder-portrait-blush.webp" width="1024" height="1536" alt="Heather Nash, Founder & CEO of Beautifully Brokered, in a blush blazer">
     </div>
   </div>
 </section>
