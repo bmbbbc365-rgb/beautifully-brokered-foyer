@@ -419,54 +419,57 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
 @media(max-width:600px){.portfolio-search input{flex:1 1 100%;width:100%;}.product-preview figcaption a{white-space:normal;}.product-card h4{line-height:1.2;}.nav-links{gap:.25rem .65rem;}}
 
 
-/* Public concierge: the approved blush-and-ivory contact concept. */
-#contact{position:relative;max-width:none;padding:clamp(3rem,6vw,6rem) clamp(1rem,5vw,5rem);text-align:left;color:#172038;background:radial-gradient(ellipse at 10% 15%,#fffaf6b5,transparent 36%),radial-gradient(ellipse at 85% 94%,#cc78914d,transparent 42%),linear-gradient(128deg,#fae9e7 0%,#f3d8df 45%,#fff7f1 70%,#eecbd6 100%);border-top:1px solid #bc8791;}
-.concierge-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(1.75rem,5vw,4.5rem);align-items:start;}
-.concierge-grid>*{min-width:0;}
-#contact .concierge-intro{background:transparent!important;box-shadow:none!important;border:0!important;}
-#contact .concierge-brand{font-family:'Outfit',system-ui,sans-serif;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.17em;color:#20304b;margin:0 0 1.6rem;padding-bottom:.9rem;border-bottom:1px solid #b88177;}
-#contact h2{font-family:'Cormorant Garamond',Georgia,serif;color:#15182f;font-size:clamp(3.1rem,5vw,5.2rem);line-height:.99;margin:0 0 1.2rem;text-align:left;letter-spacing:-.03em;}
-#contact .concierge-lead{font-size:clamp(1.05rem,1.5vw,1.3rem);color:#364052;line-height:1.5;margin:0 0 1.35rem;}
-#contact .concierge-door{display:block;margin:0;border-radius:3px;overflow:hidden;text-align:center;color:#701d3d;font-weight:600;text-decoration:underline;text-underline-offset:3px;background:#fff8f4;border:1px solid #b88177;}
-.concierge-door img{display:block;width:100%;height:auto;}
-.concierge-door span{display:block;padding:.85rem .6rem;font-size:1rem;}
-#contact .concierge-direct{font-size:.87rem;color:#5a3f4c;margin:1rem 0 0;}
-#contact .concierge-direct a{color:#701d3d;text-decoration:underline;text-underline-offset:3px;}
-#contact .concierge-form{position:relative;background:linear-gradient(145deg,#fffdfa,#fff6f2);padding:clamp(1.35rem,3.5vw,2.6rem);border:1px solid #bd8a78;box-shadow:0 0 0 3px #f8dfcf,0 0 0 4px #b88177,0 16px 40px #72354826;color:#142039;border-radius:2px;}
-#contact .concierge-form h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2.5rem,4vw,3.8rem);color:#15182f;line-height:1;margin:0 0 .25rem;font-weight:600;}
-#contact .concierge-subtitle{font-size:1rem;color:#544351;padding-bottom:1rem;margin:0 0 1rem;border-bottom:1px solid #bd8a78;}
-.concierge-reasons{border:0;padding:0;margin:0 0 1rem;display:grid;gap:.1rem;min-width:0;}
-.concierge-reasons legend,.concierge-fields label{font-weight:600;font-size:.95rem;color:#172038;margin-bottom:.4rem;}
-.concierge-reasons label{display:flex;align-items:center;gap:.65rem;min-height:38px;cursor:pointer;color:#263248;font-size:.95rem;line-height:1.35;}
-.concierge-reasons input{width:18px;height:18px;flex:0 0 18px;margin:0;accent-color:#701d3d;}
-.concierge-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;}
-.concierge-fields>div{min-width:0;display:flex;flex-direction:column;}
-.concierge-wide{grid-column:1/-1;}
-.concierge-fields label span{font-weight:400;}
-.concierge-fields input,.concierge-fields textarea{width:100%;min-width:0;font:inherit;font-size:1rem;color:#172038;background:#fffdfb;border:1px solid #9d6378;border-radius:4px;padding:.6rem .75rem;min-height:46px;outline:none;}
-.concierge-fields textarea{min-height:110px;resize:vertical;}
-.concierge-fields input:focus,.concierge-fields textarea:focus{border-color:#701d3d;box-shadow:0 0 0 2px #b76e794a;}
-.concierge-reasons input:focus-visible,.concierge-submit:focus-visible,#contact a:focus-visible{outline:3px solid #ad6a81;outline-offset:3px;}
-.concierge-honey{display:none!important;}
-.concierge-submit{width:100%;display:block;margin:1.3rem 0 .8rem;padding:.85rem 1.2rem;border:1px solid #771334;border-radius:5px;background:linear-gradient(110deg,#64102f,#841b42);color:white;font:inherit;font-size:1.1rem;font-weight:600;min-height:48px;cursor:pointer;transition:background .15s;}
-.concierge-submit:hover{background:#4d102a;}
-#contact .concierge-privacy{font-size:.78rem;text-align:center;line-height:1.5;color:#5a3f4c;margin:0;}
-#contact .concierge-privacy a{color:#701d3d;text-decoration:underline;}
-@media(max-width:850px),(hover:none) and (pointer:coarse) and (max-width:1100px){.concierge-grid{grid-template-columns:minmax(0,1fr);max-width:640px;gap:2.5rem;}#contact .concierge-door img{max-height:440px;object-fit:cover;}#contact .concierge-brand{font-size:.72rem;letter-spacing:.11em;}#contact h2{font-size:clamp(2.9rem,8vw,4.3rem);}}
-@media(max-width:520px){.concierge-fields{grid-template-columns:minmax(0,1fr);}.concierge-form{margin:0 4px;}.concierge-reasons label{min-height:44px;}#contact .concierge-form h3{font-size:2.6rem;}}
-
-.product-preview--path-video video{max-height:530px;object-fit:contain;}\n
-/* Dark luxury contact override */
-#contact{background:linear-gradient(160deg,#0c1224 0%,#1a1428 50%,#0f1628 100%)!important;color:#F4E9EF!important;border-top:1px solid rgba(183,110,121,.4)!important;}
-#contact h2{color:#FFF9FC!important;}
-#contact .concierge-lead{color:#F1DCCB!important;}
-#contact .concierge-form{background:linear-gradient(145deg,#161e32,#1e1628)!important;border:1px solid rgba(183,110,121,.45)!important;box-shadow:0 20px 60px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,249,252,.08)!important;color:#F4E9EF!important;}
-#contact .concierge-form h3{color:#FFF9FC!important;}
-.concierge-reasons legend,.concierge-fields label{color:#F4E9EF!important;}
-.concierge-reasons label{color:#F1DCCB!important;}
-.concierge-fields input,.concierge-fields textarea{background:#0f1628!important;border-color:rgba(183,110,121,.4)!important;color:#FFF9FC!important;}
-#contact .concierge-privacy{color:#CCD5E5!important;}
-#contact .concierge-door{background:transparent!important;border-color:rgba(183,110,121,.4)!important;color:#E8AFC1!important;}
+/* Executive contact — dark marble, functional form and single architectural entrance. */
+#contact{position:relative;max-width:none;padding:0;color:#f9f0f4;text-align:left;background:linear-gradient(115deg,#0b101c,#151321 62%,#0c1220);border-top:1px solid #b77e7850;overflow:hidden;scroll-margin-top:10px}
+#contact .concierge-grid{max-width:1540px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:0;align-items:stretch}
+#contact .concierge-grid>*{min-width:0}
+#contact .concierge-intro{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:650px;margin:0;padding:clamp(2rem,4vw,4.1rem);background:linear-gradient(90deg,rgba(9,12,21,.65),rgba(9,12,21,.23) 64%,rgba(9,12,21,.04)),url('executive-entrance.webp') center center/cover no-repeat!important;box-shadow:none!important;border:0!important}
+#contact .concierge-brand{font-size:.73rem;font-weight:600;text-transform:uppercase;letter-spacing:.15em;color:#f2c6d5;margin:0 0 1.3rem;padding:0;border:0}
+#contact h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(3.3rem,5.5vw,6rem);line-height:.98;letter-spacing:-.035em;color:#fff7f7;margin:0 0 1.4rem;text-shadow:0 3px 18px #0008;text-align:left;max-width:10ch}
+#contact h2:after{display:block;content:'';width:72px;height:3px;background:#e9a7bb;margin-top:1.5rem}
+#contact .concierge-lead{font-size:clamp(1.03rem,1.6vw,1.3rem);line-height:1.6;color:#faedf2;max-width:34ch;margin:0 0 1.6rem;text-shadow:0 2px 10px #000b}
+#contact .concierge-door{display:inline-block;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;margin:0;color:#ffd0dd;font-weight:600;font-size:1rem;text-decoration:underline;text-underline-offset:5px;text-align:left;overflow-wrap:anywhere}
+#contact .concierge-door:hover,#contact .concierge-direct a:hover{color:white}
+#contact .concierge-direct{font-size:.85rem;color:#e5d5de;margin:1rem 0 0;text-shadow:0 2px 8px #000}
+#contact .concierge-direct a{color:#ffd0dd;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+#contact .concierge-form{align-self:center;min-width:0;position:relative;margin:clamp(1.5rem,3vw,3.2rem);padding:clamp(1.5rem,3.1vw,3rem);background:linear-gradient(150deg,#25232e,#141824 52%,#101723)!important;color:#f9eff3;border:1px solid #cbaeb6;border-radius:12px;box-shadow:0 0 0 1px #cbaeb62a,inset 0 0 26px #e0a5ba12,0 15px 50px #0004}
+#contact .concierge-form h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2.8rem,4.4vw,4.4rem);color:#fff7fa;line-height:1.03;margin:0 0 .35rem;font-weight:500}
+#contact .concierge-subtitle{font-size:.91rem;color:#d8cbd7;margin:0 0 1.3rem}
+#contact .concierge-reasons{border:0;padding:0;margin:0 0 1.45rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;min-width:0}
+#contact .concierge-reasons legend,#contact .concierge-fields label{font-weight:600;font-size:.96rem;color:#fcf4f8;margin-bottom:.45rem}
+#contact .concierge-reasons legend{padding:0;margin-bottom:.8rem}
+#contact .concierge-reasons label{display:flex;align-items:center;gap:.45rem;justify-content:center;text-align:center;position:relative;min-height:46px;cursor:pointer;padding:.6rem .7rem;border:1px solid #9995a5;border-radius:24px;color:#f7eef4;font-size:.86rem;line-height:1.35;transition:background .15s,border-color .15s}
+#contact .concierge-reasons label:hover{background:#ffffff10;border-color:#f2bfce}
+#contact .concierge-reasons label:has(input:checked){background:#6c2341;border-color:#f0b8cf;color:#fff}
+#contact .concierge-reasons label:has(input:focus-visible){outline:2px solid #f7c9db;outline-offset:3px}
+#contact .concierge-reasons input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+#contact .concierge-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem 1.2rem}
+#contact .concierge-fields>div{min-width:0;display:flex;flex-direction:column}
+#contact .concierge-wide{grid-column:1/-1}
+#contact .concierge-fields label span{font-weight:400;color:#ddd1dc}
+#contact .concierge-fields input,#contact .concierge-fields textarea{width:100%;min-width:0;font:inherit;font-size:1rem;color:#fff5f9;background:#ffffff08;border:1px solid #9994a4;border-radius:5px;padding:.65rem .8rem;min-height:47px;outline:none;color-scheme:dark}
+#contact .concierge-fields textarea{min-height:115px;resize:vertical}
+#contact .concierge-fields input:focus,#contact .concierge-fields textarea:focus{border-color:#f2b5ca;box-shadow:0 0 0 2px #d88da744}
+#contact .concierge-submit:focus-visible,#contact a:focus-visible{outline:3px solid #f1b5c7;outline-offset:4px}
+#contact .concierge-honey{display:none!important}
+#contact .concierge-submit{width:100%;display:block;margin:1.4rem 0 .9rem;padding:.95rem 1.2rem;border:1px solid #b4446b;border-radius:6px;background:linear-gradient(110deg,#70142f,#861d45);color:#fff;font:inherit;font-size:1.1rem;font-weight:600;min-height:50px;cursor:pointer;transition:background .15s}
+#contact .concierge-submit:hover{background:#9a2852}
+#contact .concierge-privacy{font-size:.77rem;text-align:center;line-height:1.6;color:#d8cbd8;margin:0}
+#contact .concierge-privacy a{color:#f5c5d6;text-decoration:underline}
+.product-preview--path-video video{max-height:530px;object-fit:contain}
+@media(max-width:850px),(hover:none) and (pointer:coarse) and (max-width:1100px){
+  #contact .concierge-grid{grid-template-columns:minmax(0,1fr)}
+  #contact .concierge-intro{min-height:440px;background-position:center 53%!important;padding:2.25rem 1.5rem}
+  #contact .concierge-form{margin:1.25rem auto 2.5rem;width:calc(100% - 2rem);max-width:650px}
+  #contact h2{font-size:clamp(3.2rem,9vw,5rem)}
+}
+@media(max-width:520px){
+  #contact .concierge-intro{min-height:420px;padding:2rem 1.4rem}
+  #contact .concierge-brand{font-size:.65rem;letter-spacing:.09em}
+  #contact .concierge-fields,#contact .concierge-reasons{grid-template-columns:minmax(0,1fr)}
+  #contact .concierge-form{padding:1.4rem}
+  #contact .concierge-form h3{font-size:2.8rem}
+}
 </style>
 </head>
 <body>
@@ -647,7 +650,7 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
     <div class="product-grid">
       <article class="product-card"><h4>RePlant</h4><p>A structured intake and personal-context planning initiative exploring goals, needs and support pathways. It is designed to support individualized planning, goal setting and coordinated resource discovery.</p></article>
       <article class="product-card"><h4>ReEntry (120-Day)</h4><p>A release-preparation architecture built around a proposed 120-day planning sequence, structured questionnaires, completion tracking and appropriate staff-request routing. Its purpose is to help organize the transition from incarceration toward community reintegration.</p></article>
-      <article class="product-card"><h4>A Path Forward</h4><figure class="product-preview"><a href="previews/path-forward.webp" target="_blank" rel="noopener" aria-label="Open full-size screenshot"><img src="previews/path-forward.webp" alt="Four of the ten A Path Forward modules for release obligations, documents, independent living, and recovery" width="674" height="484" loading="lazy"></a><figcaption><span>A Path Forward · Four of ten connected modules</span><a href="previews/path-forward.webp" target="_blank" rel="noopener">View full size</a></figcaption></figure><figure class="product-preview product-preview--path-video"><video muted playsinline controls preload="metadata" width="540" height="884" aria-label="A Path Forward public platform walkthrough of the ten modules, personal roadmap, Bridge AI and community resource navigation"><source src="previews/a-path-forward-walkthrough.mp4" type="video/mp4"></video><figcaption><span>A Path Forward · Platform walkthrough</span></figcaption></figure><p>A modular support initiative for recovery, reentry and major life transitions. Its design connects structured planning, practical steps and resource navigation so people and organizations can better coordinate support beyond an initial transition.</p></article>
+      <article class="product-card"><h4>A Path Forward</h4><figure class="product-preview"><a href="previews/path-forward.webp" target="_blank" rel="noopener" aria-label="Open full-size screenshot"><img src="previews/path-forward.webp" alt="Four of the ten A Path Forward modules for release obligations, documents, independent living, and recovery" width="674" height="484" loading="lazy"></a><figcaption><span>A Path Forward · Four of ten connected modules</span><a href="previews/path-forward.webp" target="_blank" rel="noopener">View full size</a></figcaption></figure><figure class="product-preview product-preview--path-video"><video muted playsinline controls preload="none" poster="previews/path-forward-poster.jpg" width="540" height="884" aria-label="A Path Forward public platform walkthrough of the ten modules, personal roadmap, Bridge AI and community resource navigation"><source src="previews/a-path-forward-walkthrough.mp4" type="video/mp4"></video><figcaption><span>A Path Forward · Platform walkthrough</span></figcaption></figure><p>A modular support initiative for recovery, reentry and major life transitions. Its design connects structured planning, practical steps and resource navigation so people and organizations can better coordinate support beyond an initial transition.</p></article>
       <article class="product-card"><h4>JuvEntry · Family Portal</h4><p>Related juvenile and family-facing reentry concepts exploring appropriately coordinated support for young people and families.</p></article>
       <article class="product-card"><h4>Court Face · Education Face · Parole Board Face · Corrections Officer Face · ADC Intake · Correctional Control Panel</h4><p>Role-specific institutional workspace and intake concepts designed to explore how information and authorized workflows could be organized for distinct justice-system participants. The architecture emphasizes role-appropriate information, coordinated workflows and continuity of support.</p></article>
     </div>
@@ -750,8 +753,7 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
       <h2 id="contact-title">Let’s build something together.</h2>
       <p class="concierge-lead">Tell us where you want to go. We’ll help you find the right starting point.</p>
       <a class="concierge-door" href="https://buildmyblueprintbbc.com/login" aria-label="Already a member? Enter Build My Blueprint">
-        <img src="concierge-door.webp" alt="An inviting open doorway framed in rose gold and navy marble" width="701" height="555" loading="lazy">
-        <span>Already a member? Enter Build My Blueprint</span>
+        Already a member? Enter Build My Blueprint
       </a>
       <p class="concierge-direct">Prefer email? <a href="mailto:hn.broker.26@gmail.com">hn.broker.26@gmail.com</a></p>
     </div>
