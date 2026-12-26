@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heather Nash · Beautifully Brokered</title>
+<meta name="description" content="Heather Nash, founder of Beautifully Brokered Consulting, LLC. Bridging Purpose. Building Possibilities. When there's a barrier, we build bridges.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blush: #F4D6E1;
+  --dusty-rose: #D98FA4;
+  --vibrant-pink: #FF4FA3;
+  --deep-fuchsia: #C82476;
+  --burgundy: #701D3D;
+  --maroon: #4D102A;
+  --deep-plum: #44243E;
+  --lavender: #C8A4F4;
+  --midnight-navy: #10182F;
+  --slate-blue: #465D78;
+  --smoky-blue: #8494A8;
+  --rose-gold: #B76E79;
+  --champagne: #D6B89C;
+  --ivory: #FFF9FC;
+  --soft-white: #FDF8F9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: #0c1224;
+  color: var(--ivory);
+  line-height: 1.7;
+  font-weight: 400;
+}
+a { color: var(--blush); text-decoration: none; }
+a:hover { color: var(--rose-gold); }
+
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(16, 24, 47, 0.95);
+  backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(183, 110, 121, 0.35);
+  padding: 1.1rem 3rem;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.logo-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem; font-weight: 600;
+  color: var(--blush); letter-spacing: 0.02em;
+}
+.logo-mark span { color: var(--rose-gold); font-style: italic; }
+.nav-links { display: flex; gap: 2.2rem; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.05em; }
+.nav-links a { color: var(--champagne); }
+.nav-links a:hover { color: var(--rose-gold); }
+
+/* HERO — deeper marble presence */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center;
+  padding: 9rem 4rem 6rem;
+  background:
+    linear-gradient(165deg, rgba(16, 24, 47, 0.94) 0%, rgba(68, 36, 62, 0.9) 40%, rgba(77, 16, 42, 0.88) 100%),
+    radial-gradient(ellipse at 75% 15%, rgba(183, 110, 121, 0.4), transparent 55%),
+    radial-gradient(ellipse at 15% 85%, rgba(244, 214, 225, 0.18), transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='300' height='300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='0.12'/%3E%3C/svg%3E");
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 30% 40%, rgba(183, 110, 121, 0.08), transparent 60%);
+  pointer-events: none;
+}
+.hero-content { max-width: 960px; position: relative; z-index: 1; }
+.hero-eyebrow {
+  font-size: 0.78rem; letter-spacing: 0.32em; text-transform: uppercase;
+  color: var(--rose-gold); font-weight: 500; margin-bottom: 1.5rem;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(4rem, 8.5vw, 7.4rem);
+  font-weight: 500; line-height: 0.88; color: white;
+  margin-bottom: 1rem; letter-spacing: -0.02em;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.25);
+}
+.hero h1 em { font-style: italic; color: var(--blush); display: block; font-size: 0.65em; margin-top: 0.08em; }
+.hero-lead {
+  font-size: 1.45rem; color: var(--champagne); font-weight: 300;
+  max-width: 660px; margin-bottom: 0.5rem; line-height: 1.45;
+}
+.hero-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem; font-style: italic; color: var(--rose-gold);
+  margin: 1.3rem 0 2.6rem;
+}
+.hero-ctas { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-block; background: var(--rose-gold); color: var(--midnight-navy);
+  padding: 1.05rem 2.4rem; border-radius: 2px; font-weight: 500;
+  letter-spacing: 0.08em; font-size: 0.88rem; text-transform: uppercase;
+  transition: all 0.25s;
+  box-shadow: 0 4px 20px rgba(183, 110, 121, 0.3);
+}
+.btn-primary:hover { background: var(--blush); transform: translateY(-2px); }
+.btn-secondary {
+  display: inline-block; background: transparent; color: var(--blush);
+  border: 1px solid var(--rose-gold); padding: 1.05rem 2.4rem; border-radius: 2px;
+  font-weight: 500; letter-spacing: 0.08em; font-size: 0.88rem; text-transform: uppercase;
+  transition: all 0.25s;
+}
+.btn-secondary:hover { background: rgba(183, 110, 121, 0.18); color: white; }
+
+section { padding: 5.5rem 4rem; max-width: 1240px; margin: 0 auto; }
+.hero { padding: 7.5rem 4rem 5rem; }
+.founder { padding: 5.5rem 4rem; background: linear-gradient(180deg, #fff9fc 0%, #f4d6e1 35%, #fff9fc 100%); color: var(--midnight-navy); }
+.founder h2 { color: var(--midnight-navy); }
+.founder-text p { color: #333; }
+.founder-quote { color: var(--burgundy); }
+.ecosystem { background: #0f1628; padding: 5.5rem 4rem; }
+.blueprint { padding: 5.5rem 4rem; }
+.journey { background: linear-gradient(180deg, #fff9fc 0%, #f8eef2 100%); color: var(--midnight-navy); padding: 5.5rem 4rem; }
+.journey h2 { color: var(--midnight-navy); }
+.contact { padding: 5.5rem 4rem 6.5rem; background: linear-gradient(180deg, #f4d6e1, #fff9fc); color: var(--midnight-navy); }
+.contact h2 { color: var(--midnight-navy); }
+.section-label {
+  font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--rose-gold); margin-bottom: 0.9rem; font-weight: 500;
+}
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.6rem, 5vw, 4.1rem);
+  font-weight: 500; color: var(--ivory); line-height: 1.06;
+  margin-bottom: 1.6rem; letter-spacing: -0.015em;
+}
+.lead { font-size: 1.18rem; color: var(--champagne); max-width: 760px; margin-bottom: 2.2rem; font-weight: 300; }
+
+/* FOUNDER — richer contrast */
+.founder {
+  background: linear-gradient(180deg, #0c1224 0%, #1a1428 50%, #0c1224 100%);
+  padding: 7rem 4rem; max-width: none;
+}
+.founder-inner {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 5rem; align-items: start;
+}
+.founder-text p { margin-bottom: 1.3rem; font-size: 1.04rem; color: #e8e0e4; }
+.founder-quote {
+  font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-style: italic;
+  color: var(--blush); line-height: 1.35; margin: 1.8rem 0;
+  padding-left: 1.4rem; border-left: 2px solid var(--rose-gold);
+}
+.credentials {
+  display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem;
+}
+.cred {
+  background: rgba(183, 110, 121, 0.12); border: 1px solid rgba(183, 110, 121, 0.35);
+  padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.82rem;
+  color: var(--blush); font-weight: 500;
+}
+.photo-placeholder {
+  background: linear-gradient(155deg, #2a1c28 0%, #3d2436 50%, #1e1424 100%);
+  aspect-ratio: 3/4; border-radius: 6px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 2.5rem; color: var(--blush);
+  border: 1px solid rgba(183, 110, 121, 0.4);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+}
+.photo-placeholder strong { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; display: block; margin-bottom: 0.6rem; color: var(--rose-gold); }
+
+/* ECOSYSTEM */
+.ecosystem { background: #0f1628; }
+.category { margin-bottom: 3.5rem; }
+.category h3 {
+  font-family: 'Cormorant Garamond', serif; font-size: 1.85rem; color: var(--rose-gold);
+  margin-bottom: 1.2rem; border-bottom: 1px solid rgba(183, 110, 121, 0.3); padding-bottom: 0.5rem;
+}
+.product-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;
+}
+.product-card {
+  background: rgba(255, 249, 252, 0.04); padding: 1.9rem; border-radius: 6px;
+  border: 1px solid rgba(183, 110, 121, 0.2);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.2);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.3); border-color: rgba(183, 110, 121, 0.45); }
+.product-card h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--ivory); margin-bottom: 0.5rem; }
+.product-card p { color: #c9c0c4; font-size: 0.92rem; }
+.status { font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--rose-gold); margin-top: 0.6rem; font-weight: 500; }
+
+/* BLUEPRINT */
+.blueprint {
+  background: linear-gradient(145deg, #0c1224 0%, #2a1a2e 100%);
+  color: white; padding: 7.5rem 4rem; max-width: none; text-align: center;
+  position: relative;
+}
+.blueprint h2 { color: white; }
+.blueprint .lead { color: var(--blush); margin-left: auto; margin-right: auto; }
+.door-grid { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 2rem; }
+.door {
+  background: rgba(255, 249, 252, 0.05); border: 1px solid rgba(183, 110, 121, 0.4);
+  padding: 1.9rem 1.6rem; border-radius: 6px; min-width: 200px; max-width: 240px;
+  transition: all 0.25s;
+}
+.door:hover { background: rgba(255, 249, 252, 0.1); border-color: var(--rose-gold); transform: translateY(-4px); }
+.door h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--rose-gold); margin-bottom: 0.4rem; }
+.door p { font-size: 0.88rem; color: var(--blush); }
+
+/* JOURNEY */
+.journey { background: #0c1224; }
+.timeline { margin-top: 2rem; }
+.timeline-item {
+  display: grid; grid-template-columns: 160px 1fr; gap: 2rem;
+  padding: 1.5rem 0; border-bottom: 1px solid rgba(183, 110, 121, 0.18);
+}
+.timeline-item:last-child { border-bottom: none; }
+.timeline-label { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--rose-gold); font-weight: 600; }
+.timeline-item p { color: #e0d8dc; }
+
+/* CONTACT */
+.contact {
+  text-align: center; padding: 7.5rem 4rem 8.5rem;
+  background: linear-gradient(180deg, #0c1224, #1a1428);
+}
+.contact a.email {
+  display: inline-block; font-size: 1.5rem; font-weight: 500; color: var(--blush);
+  border-bottom: 1px solid var(--rose-gold); padding-bottom: 3px; margin-top: 0.75rem;
+}
+
+footer {
+  text-align: center; padding: 2.75rem; font-size: 0.82rem; color: var(--smoky-blue);
+  border-top: 1px solid rgba(183, 110, 121, 0.2); background: #0a101c;
+}
+
+@media (max-width: 980px) {
+  .founder-inner, .timeline-item { grid-template-columns: 1fr; gap: 1.5rem; }
+  nav { padding: 1rem 1.25rem; }
+  .nav-links { gap: 1.25rem; font-size: 0.8rem; }
+  .hero, section, .founder, .blueprint, .contact { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .door-grid { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo-mark">Beautifully <span>Brokered</span></div>
+  <div class="nav-links">
+    <a href="#founder">Founder</a>
+    <a href="#ecosystem">Ecosystem</a>
+    <a href="#blueprint">Blueprint</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Founder & CEO · Beautifully Brokered Consulting, LLC</div>
+    <h1>Heather<br><em>Nash</em></h1>
+    <p class="hero-lead">When there's a barrier, we build bridges.</p>
+    <div class="hero-tagline">Bridging Purpose. Building Possibilities.</div>
+    <div class="hero-ctas">
+      <a href="#founder" class="btn-primary">Meet the Founder</a>
+      <a href="#ecosystem" class="btn-secondary">Explore the Work</a>
+    </div>
+  </div>
+</header>
+
+<section class="founder" id="founder">
+  <div class="founder-inner">
+    <div class="founder-text">
+      <div class="section-label">The Founder</div>
+      <h2>A real person.<br>A meaningful purpose.<br>An extraordinary vision.</h2>
+      <p>I’m Heather Nash. I founded Beautifully Brokered Consulting, LLC because I kept watching capable people become the integration layer between systems that were never designed to talk to each other.</p>
+      <p>My background includes approximately nine years in emergency medical services across EMT and paramedic roles, service as Liberty EMS Operations Director, Emergency Medical Services Distinguished Service recognition, Arkansas life and health insurance licensure, American Heart Association BLS Instructor certification, and experience in insurance and employee benefits. I completed a Bachelor of Arts in Interdisciplinary Studies from Southern New Hampshire University with a 4.0 GPA, concentrations in Professional Writing Essentials and Public Relations & Communications, and recognition including the President’s List, Alpha Sigma Lambda, and Sigma Alpha Pi.</p>
+      <div class="founder-quote">I’m a mother of five in Arkansas. I’m building this through lived experience, interdisciplinary thinking, education, and the determination to make systems work better together.</div>
+      <p>I see problems, study how systems function, identify where they fail, and design ways to close the gaps. This space is open so you can see who is behind the work and what is being built before you decide whether to walk further in.</p>
+      <div class="credentials">
+        <span class="cred">BA Interdisciplinary Studies, 4.0</span>
+        <span class="cred">President’s List</span>
+        <span class="cred">Alpha Sigma Lambda</span>
+        <span class="cred">Sigma Alpha Pi</span>
+        <span class="cred">EMS Distinguished Service</span>
+        <span class="cred">Former EMS Operations Director</span>
+        <span class="cred">Paramedic</span>
+        <span class="cred">BLS Instructor</span>
+        <span class="cred">Arkansas Insurance Licenses</span>
+      </div>
+    </div>
+    <div class="founder-photo">
+      <img src="founder-portrait.jpg" alt="Heather Nash, Founder & CEO of Beautifully Brokered" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid rgba(183, 110, 121, 0.4); box-shadow: 0 30px 80px rgba(0,0,0,0.35);">
+    </div>
+  </div>
+</section>
+
+<section class="ecosystem" id="ecosystem">
+  <div class="section-label">The Ecosystem</div>
+  <h2>One identity.<br>A full portfolio of work.</h2>
+  <p class="lead">Beautifully Brokered is the parent. Initiatives below are organized by relationship.</p>
+
+  <div class="category">
+    <h3>Individuals, Families, Education & Community</h3>
+    <div class="product-grid">
+      <div class="product-card"><h4>Build My Blueprint™ / BBC 365</h4><p>The interconnected platform at the center of Beautifully Brokered. Five audience pathways for individuals, families, employers, strategic partners, and community.</p><div class="status">Active platform</div></div>
+      <div class="product-card"><h4>Blueprint Collective</h4><p>Connected pathways and learning experiences supporting education and opportunity.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Prepare Your Pitch</h4><p>Helping founders and organizations articulate what they are building with clarity and force.</p><div class="status">Established initiative</div></div>
+      <div class="product-card"><h4>Emergency Hub</h4><p>Emergency preparedness and resource access tools within the Beautifully Brokered platform. Distinct from OMNI Emergency Management.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>A Path Forward</h4><p>Structured pathways supporting individuals rebuilding their lives and pursuing meaningful opportunities.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Family Vault</h4><p>Family-centered tools for organizing important information and resources.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>My Day</h4><p>Personal organization and everyday-life management within the broader ecosystem.</p><div class="status">Developing</div></div>
+    </div>
+  </div>
+
+  <div class="category">
+    <h3>Healthcare & Emergency Services</h3>
+    <div class="product-grid">
+      <div class="product-card"><h4>OMNI HANDOFF™</h4><p>Consent-based healthcare interoperability connecting EMS, hospitals, and care settings. Field to Facility, Nothing Dropped. Complements existing systems such as Epic and MyChart.</p><div class="status">In active development</div></div>
+      <div class="product-card"><h4>OMNI Health</h4><p>Broader healthcare coordination and longitudinal information architecture within the OMNI ecosystem.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>OMNI Emergency Management</h4><p>Incident coordination, disaster response, mass-casualty management, and resource-aware emergency operations.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>PRRR</h4><p>The patient-facing portal that gives individuals control over consent, authorized sharing, and access to their longitudinal information so nothing is lost between care settings.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>My OMNI</h4><p>The patient experience layer of the OMNI ecosystem. PRRR is the portal initiative; My OMNI is how patients engage with consent, records, outcomes, and education resources.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>BBC Billing Intelligence Center</h4><p>Documentation completeness, reimbursement workflows, and operational financial intelligence informed by frontline EMS experience.</p><div class="status">Developing</div></div>
+    </div>
+  </div>
+
+  <div class="category">
+    <h3>Employers & Business Infrastructure</h3>
+    <div class="product-grid">
+      <div class="product-card"><h4>BBC Workforce</h4><p>Employer and workforce management including payroll, timekeeping, scheduling, credential management, onboarding, and organizational administration.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Employee Benefits Solutions</h4><p>Benefits and related infrastructure tools for employers.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Business Automation</h4><p>Custom connections and automation for operational needs.</p><div class="status">Active capability</div></div>
+    </div>
+  </div>
+
+  <div class="category">
+    <h3>Artificial Intelligence & Technology Infrastructure</h3>
+    <div class="product-grid">
+      <div class="product-card"><h4>Bridget PA</h4><p>Personal AI assistant development focused on persistent memory, voice interaction, permissions, and owner-controlled capabilities.</p><div class="status">Prototype / developing</div></div>
+      <div class="product-card"><h4>Rax Headquarters</h4><p>The orchestration environment that organizes specialized agents under clear permissions so work stays controlled and accountable.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Rax Cloud</h4><p>Owner-controlled orchestration and infrastructure layer supporting approvals, secure webhooks, and restart recovery.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>BBC Private Cloud</h4><p>The private infrastructure environment that hosts and protects the broader Beautifully Brokered application stack.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Rax Smart Home</h4><p>Experimental smart-home integration for centralized control of compatible household technology.</p><div class="status">Experimental</div></div>
+      <div class="product-card"><h4>BBID</h4><p>Identity and access capabilities within the broader technology ecosystem.</p><div class="status">Developing</div></div>
+      <div class="product-card"><h4>Billfold</h4><p>Financial organization concept for centralizing bills, balances, and payment priorities.</p><div class="status">Developing</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="blueprint" id="blueprint">
+  <div class="section-label" style="color: var(--rose-gold);">Build My Blueprint™</div>
+  <h2>Welcome to Build My Blueprint™</h2>
+  <p class="lead">Which door can we help you choose?</p>
+  <p style="max-width: 640px; margin: 0 auto 2rem; color: var(--champagne);">No Wrong Door. There is no incorrect starting point. The work begins with what you actually need.</p>
+  <div class="door-grid">
+    <div class="door"><h4>Individuals</h4><p>Personal pathways and capabilities.</p></div>
+    <div class="door"><h4>Families</h4><p>Connected tools for family needs.</p></div>
+    <div class="door"><h4>Employers</h4><p>Workforce and operational infrastructure.</p></div>
+    <div class="door"><h4>Strategic Partners</h4><p>Collaboration and shared development.</p></div>
+    <div class="door"><h4>Community</h4><p>Nonprofit and public-serving organizations.</p></div>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="section-label">The Journey</div>
+  <h2>Experience, education,<br>and what is being built.</h2>
+  <p class="lead">Tangible markers of the path so far.</p>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-label">Education</div>
+      <div>Bachelor’s degree in Interdisciplinary Studies, 4.0 GPA. Concentrations in Professional Writing Essentials and Public Relations & Communications. President’s List, Alpha Sigma Lambda, Sigma Alpha Pi.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-label">Healthcare & EMS</div>
+      <div>Frontline healthcare professional. Former EMS operations director. Emergency Medical Services Distinguished Service recognition.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-label">Company Formation</div>
+      <div>Beautifully Brokered Consulting, LLC founded. Focused on connecting systems, building capabilities, and closing operational gaps.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-label">Current Development</div>
+      <div>OMNI HANDOFF™ in active modular development. Build My Blueprint operating as the broader platform. Multiple initiatives advancing across healthcare, community, workforce, and AI infrastructure.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-label">Seeking Partners</div>
+      <div>Early adopters, healthcare organizations, technology partners, and strategic collaborators invited to shape the next stages.</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">Connect</div>
+  <h2>Existing members, new inquiries,<br>and partnership conversations.</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2rem; max-width: 900px; margin-left: auto; margin-right: auto;">
+    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
+      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Existing Members</h4>
+      <p style="font-size: 0.92rem; color: #333;">Access the platforms you already use.</p>
+      <a href="#" style="display: inline-block; margin-top: 0.8rem; color: var(--rose-gold); font-weight: 500;">Platform Login</a>
+    </div>
+    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
+      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Request a Demonstration</h4>
+      <p style="font-size: 0.92rem; color: #333;">See the work in context before deciding next steps.</p>
+      <a href="mailto:hn.broker.26@gmail.com?subject=Demonstration%20Request" style="display: inline-block; margin-top: 0.8rem; color: var(--rose-gold); font-weight: 500;">Request Demo</a>
+    </div>
+    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
+      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Partnership Inquiries</h4>
+      <p style="font-size: 0.92rem; color: #333;">Aligned development, pilot, or commercial conversations.</p>
+      <a href="mailto:hn.broker.26@gmail.com?subject=Partnership%20Inquiry" style="display: inline-block; margin-top: 0.8rem; color: var(--rose-gold); font-weight: 500;">Discuss Partnership</a>
+    </div>
+    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
+      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">General Contact</h4>
+      <p style="font-size: 0.92rem; color: #333;">Questions, media, or other inquiries.</p>
+      <a href="mailto:hn.broker.26@gmail.com" style="display: inline-block; margin-top: 0.8rem; color: var(--rose-gold); font-weight: 500;">hn.broker.26@gmail.com</a>
+    </div>
+  </div>
+  <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--smoky-blue);">Beautifully Brokered Consulting, LLC · Arkansas</p>
+</section>
+
+<footer>
+  Heather Nash · Founder & CEO · Beautifully Brokered Consulting, LLC<br>
+  Bridging Purpose. Building Possibilities. · EMPOWER. EDUCATE. ELEVATE.
+</footer>
+
+</body>
+</html>
