@@ -418,6 +418,43 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
 }
 @media(max-width:600px){.portfolio-search input{flex:1 1 100%;width:100%;}.product-preview figcaption a{white-space:normal;}.product-card h4{line-height:1.2;}.nav-links{gap:.25rem .65rem;}}
 
+
+/* Public concierge: the approved blush-and-ivory contact concept. */
+#contact{position:relative;max-width:none;padding:clamp(3rem,6vw,6rem) clamp(1rem,5vw,5rem);text-align:left;color:#172038;background:radial-gradient(ellipse at 10% 15%,#fffaf6b5,transparent 36%),radial-gradient(ellipse at 85% 94%,#cc78914d,transparent 42%),linear-gradient(128deg,#fae9e7 0%,#f3d8df 45%,#fff7f1 70%,#eecbd6 100%);border-top:1px solid #bc8791;}
+.concierge-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(1.75rem,5vw,4.5rem);align-items:start;}
+.concierge-grid>*{min-width:0;}
+#contact .concierge-intro{background:transparent!important;box-shadow:none!important;border:0!important;}
+#contact .concierge-brand{font-family:'Outfit',system-ui,sans-serif;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.17em;color:#20304b;margin:0 0 1.6rem;padding-bottom:.9rem;border-bottom:1px solid #b88177;}
+#contact h2{font-family:'Cormorant Garamond',Georgia,serif;color:#15182f;font-size:clamp(3.1rem,5vw,5.2rem);line-height:.99;margin:0 0 1.2rem;text-align:left;letter-spacing:-.03em;}
+#contact .concierge-lead{font-size:clamp(1.05rem,1.5vw,1.3rem);color:#364052;line-height:1.5;margin:0 0 1.35rem;}
+#contact .concierge-door{display:block;margin:0;border-radius:3px;overflow:hidden;text-align:center;color:#701d3d;font-weight:600;text-decoration:underline;text-underline-offset:3px;background:#fff8f4;border:1px solid #b88177;}
+.concierge-door img{display:block;width:100%;height:auto;}
+.concierge-door span{display:block;padding:.85rem .6rem;font-size:1rem;}
+#contact .concierge-direct{font-size:.87rem;color:#5a3f4c;margin:1rem 0 0;}
+#contact .concierge-direct a{color:#701d3d;text-decoration:underline;text-underline-offset:3px;}
+#contact .concierge-form{position:relative;background:linear-gradient(145deg,#fffdfa,#fff6f2);padding:clamp(1.35rem,3.5vw,2.6rem);border:1px solid #bd8a78;box-shadow:0 0 0 3px #f8dfcf,0 0 0 4px #b88177,0 16px 40px #72354826;color:#142039;border-radius:2px;}
+#contact .concierge-form h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2.5rem,4vw,3.8rem);color:#15182f;line-height:1;margin:0 0 .25rem;font-weight:600;}
+#contact .concierge-subtitle{font-size:1rem;color:#544351;padding-bottom:1rem;margin:0 0 1rem;border-bottom:1px solid #bd8a78;}
+.concierge-reasons{border:0;padding:0;margin:0 0 1rem;display:grid;gap:.1rem;min-width:0;}
+.concierge-reasons legend,.concierge-fields label{font-weight:600;font-size:.95rem;color:#172038;margin-bottom:.4rem;}
+.concierge-reasons label{display:flex;align-items:center;gap:.65rem;min-height:38px;cursor:pointer;color:#263248;font-size:.95rem;line-height:1.35;}
+.concierge-reasons input{width:18px;height:18px;flex:0 0 18px;margin:0;accent-color:#701d3d;}
+.concierge-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;}
+.concierge-fields>div{min-width:0;display:flex;flex-direction:column;}
+.concierge-wide{grid-column:1/-1;}
+.concierge-fields label span{font-weight:400;}
+.concierge-fields input,.concierge-fields textarea{width:100%;min-width:0;font:inherit;font-size:1rem;color:#172038;background:#fffdfb;border:1px solid #9d6378;border-radius:4px;padding:.6rem .75rem;min-height:46px;outline:none;}
+.concierge-fields textarea{min-height:110px;resize:vertical;}
+.concierge-fields input:focus,.concierge-fields textarea:focus{border-color:#701d3d;box-shadow:0 0 0 2px #b76e794a;}
+.concierge-reasons input:focus-visible,.concierge-submit:focus-visible,#contact a:focus-visible{outline:3px solid #ad6a81;outline-offset:3px;}
+.concierge-honey{display:none!important;}
+.concierge-submit{width:100%;display:block;margin:1.3rem 0 .8rem;padding:.85rem 1.2rem;border:1px solid #771334;border-radius:5px;background:linear-gradient(110deg,#64102f,#841b42);color:white;font:inherit;font-size:1.1rem;font-weight:600;min-height:48px;cursor:pointer;transition:background .15s;}
+.concierge-submit:hover{background:#4d102a;}
+#contact .concierge-privacy{font-size:.78rem;text-align:center;line-height:1.5;color:#5a3f4c;margin:0;}
+#contact .concierge-privacy a{color:#701d3d;text-decoration:underline;}
+@media(max-width:850px),(hover:none) and (pointer:coarse) and (max-width:1100px){.concierge-grid{grid-template-columns:minmax(0,1fr);max-width:640px;gap:2.5rem;}#contact .concierge-door img{max-height:440px;object-fit:cover;}#contact .concierge-brand{font-size:.72rem;letter-spacing:.11em;}#contact h2{font-size:clamp(2.9rem,8vw,4.3rem);}}
+@media(max-width:520px){.concierge-fields{grid-template-columns:minmax(0,1fr);}.concierge-form{margin:0 4px;}.concierge-reasons label{min-height:44px;}#contact .concierge-form h3{font-size:2.6rem;}}
+
 </style>
 </head>
 <body>
@@ -685,32 +722,43 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="section-label">Connect</div>
-  <h2>Existing members, new inquiries,<br>and partnership conversations.</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2rem; max-width: 900px; margin-left: auto; margin-right: auto;">
-    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
-      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Existing Members</h4>
-      <p style="font-size: 0.92rem; color: #333;">Access the platforms you already use.</p>
-      <a href="https://buildmyblueprintbbc.com/login" style="display: inline-block; margin-top: 0.8rem; color: var(--burgundy); font-weight: 600;">Platform Login</a>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="concierge-grid">
+    <div class="concierge-intro">
+      <p class="concierge-brand">Beautifully Brokered Consulting, LLC</p>
+      <h2 id="contact-title">Let’s build something together.</h2>
+      <p class="concierge-lead">Tell us where you want to go. We’ll help you find the right starting point.</p>
+      <a class="concierge-door" href="https://buildmyblueprintbbc.com/login" aria-label="Already a member? Enter Build My Blueprint">
+        <img src="concierge-door.webp" alt="An inviting open doorway framed in rose gold and navy marble" width="701" height="555" loading="lazy">
+        <span>Already a member? Enter Build My Blueprint</span>
+      </a>
+      <p class="concierge-direct">Prefer email? <a href="mailto:hn.broker.26@gmail.com">hn.broker.26@gmail.com</a></p>
     </div>
-    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
-      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Request a Demonstration</h4>
-      <p style="font-size: 0.92rem; color: #333;">See the work in context before deciding next steps.</p>
-      <a href="mailto:hn.broker.26@gmail.com?subject=Demonstration%20Request" style="display: inline-block; margin-top: 0.8rem; color: var(--burgundy); font-weight: 600;">Request Demo</a>
-    </div>
-    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
-      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">Partnership Inquiries</h4>
-      <p style="font-size: 0.92rem; color: #333;">Aligned development, pilot, or commercial conversations.</p>
-      <a href="mailto:hn.broker.26@gmail.com?subject=Partnership%20Inquiry" style="display: inline-block; margin-top: 0.8rem; color: var(--burgundy); font-weight: 600;">Discuss Partnership</a>
-    </div>
-    <div style="background: white; padding: 1.8rem; border-radius: 6px; border: 1px solid rgba(183,110,121,0.25);">
-      <h4 style="font-family: 'Cormorant Garamond', serif; color: var(--burgundy); margin-bottom: 0.5rem;">General Contact</h4>
-      <p style="font-size: 0.92rem; color: #333;">Questions, media, or other inquiries.</p>
-      <a href="mailto:hn.broker.26@gmail.com" style="display: inline-block; margin-top: 0.8rem; color: var(--burgundy); font-weight: 600;">hn.broker.26@gmail.com</a>
-    </div>
+    <form class="concierge-form" action="https://formsubmit.co/hn.broker.26@gmail.com" method="POST" aria-labelledby="inquiry-title" aria-describedby="inquiry-privacy">
+      <h3 id="inquiry-title">Connect with us</h3>
+      <p class="concierge-subtitle">No account required.</p>
+      <input type="hidden" name="_subject" value="Beautifully Brokered — New website inquiry">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://beautifully-brokered-foyer.vercel.app/thank-you.html">
+      <input type="hidden" name="_url" value="https://beautifully-brokered-foyer.vercel.app/#contact">
+      <div class="concierge-honey" aria-hidden="true"><label for="inquiry-honey">Leave this empty</label><input type="text" name="_honey" id="inquiry-honey" tabindex="-1" autocomplete="off"></div>
+      <fieldset class="concierge-reasons">
+        <legend>How can we help?</legend>
+        <label><input type="radio" name="Inquiry type" value="Request a demo" required> <span>Request a demo</span></label>
+        <label><input type="radio" name="Inquiry type" value="Strategic partnership"> <span>Strategic partnership</span></label>
+        <label><input type="radio" name="Inquiry type" value="Consulting &amp; custom solutions"> <span>Consulting &amp; custom solutions</span></label>
+        <label><input type="radio" name="Inquiry type" value="General inquiry"> <span>General inquiry</span></label>
+      </fieldset>
+      <div class="concierge-fields">
+        <div><label for="inquiry-name">Full name</label><input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+        <div><label for="inquiry-email">Email address</label><input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+        <div class="concierge-wide"><label for="inquiry-org">Organization <span>(optional)</span></label><input id="inquiry-org" name="Organization" type="text" autocomplete="organization" maxlength="150"></div>
+        <div class="concierge-wide"><label for="inquiry-message">Tell us a little about what you need</label><textarea id="inquiry-message" name="message" rows="5" maxlength="4000" required></textarea></div>
+      </div>
+      <button class="concierge-submit" type="submit">Send inquiry</button>
+      <p class="concierge-privacy" id="inquiry-privacy">Please do not include confidential, medical, financial, or other sensitive information. Your details will be used to respond to your inquiry and are delivered through <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a>. A verification step may be required.</p>
+    </form>
   </div>
-  <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--smoky-blue);">Beautifully Brokered Consulting, LLC · Arkansas</p>
 </section>
 
 <footer>
@@ -756,6 +804,17 @@ main,section,.ecosystem,.category,.product-grid,.product-card,.product-preview,.
     });
   }, {threshold:0.65});
   document.querySelectorAll('.product-preview video').forEach(video => observer.observe(video));
+})();
+</script>
+<script>
+(function(){
+  var form=document.querySelector('.concierge-form');
+  if(!form)return;
+  form.addEventListener('change',function(event){
+    if(event.target.name==='Inquiry type'){
+      form.elements['_subject'].value='Beautifully Brokered — '+event.target.value;
+    }
+  });
 })();
 </script>
 </body>
