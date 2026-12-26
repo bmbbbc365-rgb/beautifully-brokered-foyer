@@ -303,6 +303,84 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
 /* Trim the portrait's black letterboxing; preserve the complete branded frame. */
 .founder-photo { position:relative; aspect-ratio:1008 / 1469; overflow:hidden; border-radius:6px; border:1px solid rgba(183,110,121,.4); box-shadow:0 30px 80px rgba(0,0,0,.35); }
 .founder-photo img { display:block; position:absolute; top:-15.59%; left:0; width:100%; height:auto; max-width:none; }
+
+/* Beautifully Brokered editorial identity — exact approved marble artwork. */
+:root { --ink:#100f20; --wine:#57172f; --plum:#3e2039; --pearl:#fff9f7; --pink-stone:#f5dbe3; --metal:#e8b9a0; --gold:#d5aa83; }
+body { background:#0d1324; }
+nav { background:linear-gradient(110deg,rgba(10,15,30,.85),rgba(18,22,36,.91)),url('bbc-marble.webp') center top / max(100vw,900px) auto; border-bottom:1px solid #b77e78; box-shadow:0 5px 25px #080c19aa; }
+.logo-mark { color:#f1cbb7; text-shadow:0 1px 2px #080c19; }
+.hero { min-height: min(830px, 92svh); padding:8.5rem clamp(1.5rem,5vw,5rem) 5rem; display:grid; grid-template-columns:minmax(0, .88fr) minmax(0,1.12fr); gap:clamp(2rem,4vw,4.5rem); align-items:center; background:radial-gradient(ellipse at 92% 80%,#652b4966,transparent 50%),linear-gradient(115deg,rgba(7,11,23,.95),rgba(21,23,39,.94) 55%,rgba(59,24,42,.82)),url('bbc-marble.webp') center top / max(100vw,1000px) auto; border-bottom:1px solid #b97b79; }
+.hero-content { max-width:680px; }
+.hero h1 { font-size:clamp(3.9rem,7vw,7rem); line-height:.91; letter-spacing:-.035em; margin:1.2rem 0; }
+.hero h1 em { color:#f4c7d4; }
+.hero-eyebrow { color:#e9bba6; letter-spacing:.2em; line-height:1.6; }
+.hero-lead { font-size:clamp(1.08rem,1.6vw,1.4rem); line-height:1.6; }
+.hero-tagline { color:#f2c4d0; font-size:clamp(1.3rem,2vw,1.7rem); line-height:1.45; margin:1.35rem 0 1.8rem; }
+.hero-art { position:relative; z-index:1; margin:0; background:#10182f; padding:5px; border:1px solid #e9bba6; box-shadow:0 28px 80px #060710bb,0 0 40px #ad456536; }
+.hero-art img,.bridge-art img { display:block;width:100%;height:auto; }
+.hero-art::after { content:""; position:absolute; inset:5px; border:1px solid #f0d1b24d; pointer-events:none; }
+.hero-ctas { gap:.7rem; }
+.btn-primary,.btn-platform { background:linear-gradient(135deg,#b76e79,#f2c9b6 48%,#d6a47d 100%); border:1px solid #f3c8b0; color:#221426; box-shadow:0 5px 20px #b76e7938,inset 0 1px 0 #fff6; font-weight:600; }
+.btn-primary:hover,.btn-platform:hover { background:linear-gradient(135deg,#d98fa4,#ffe0ce,#e8bd98); color:#221426; }
+.btn-primary,.btn-secondary,.btn-platform { padding:.8rem 1.2rem; border-radius:3px; font-size:.78rem; letter-spacing:.045em; }
+.founder { background:radial-gradient(ellipse at 5% 12%,#f0bad366,transparent 43%),radial-gradient(ellipse at 90% 90%,#d5a5b24d,transparent 45%),linear-gradient(138deg,#fffbf8,#f8e6eb 60%,#f0d6de); color:var(--ink); padding:5.5rem clamp(1.5rem,5vw,5rem); border-bottom:1px solid #c89194; }
+.founder-inner { max-width:1320px;grid-template-columns:minmax(0,1.1fr) minmax(0,.85fr);gap:clamp(2rem,5vw,5rem); align-items:center; }
+.founder h2,.journey h2 { color:#301627; }
+.founder .section-label,.journey .section-label { color:#862b50; }
+.founder-text p { color:#402b3b; }
+.founder-quote { color:#6c2143; border-left:3px solid #b76e79; background:#ffffff65; padding:1rem 1.2rem; font-size:1.6rem; }
+.credentials { gap:.55rem; }
+.cred { background:#fff9f8c9; border:1px solid #be8c9b; color:#622340; font-size:.78rem; }
+.founder-photo { border:1px solid #ad7069; box-shadow:0 24px 55px #692e3d32,0 0 0 6px #f9e7dc,0 0 0 7px #c09086; }
+.ecosystem { max-width:none; background:radial-gradient(ellipse at 87% 1%,#6b31584a,transparent 35%),#101426; padding:5rem clamp(1.25rem,5vw,5rem); }
+.ecosystem > h2,.ecosystem > .section-label,.ecosystem > .lead,.ecosystem > .portfolio-note,.ecosystem > .portfolio-search,.ecosystem > .portfolio-nav,.ecosystem > .category { max-width:1320px; margin-left:auto; margin-right:auto; }
+.ecosystem > h2 { margin-bottom:1.5rem; }
+.ecosystem > .lead,.ecosystem > .portfolio-note { max-width:1320px; }
+.portfolio-search { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; margin:2rem auto 1rem; color:#f8e5eb; }
+.portfolio-search label { font-weight:500; font-size:.88rem; }
+.portfolio-search input { flex:1 1 240px; max-width:470px; padding:.75rem 1rem; border:1px solid #bc8295; border-radius:3px; background:#fff8f9; color:#34192d; font:inherit; }
+.portfolio-search input:focus { outline:2px solid #eeb6ca; outline-offset:3px; }
+#portfolio-results { font-size:.8rem; color:#f5dbe3; }
+.portfolio-nav { padding:1.1rem 0 1.4rem; border-bottom:1px solid #b77e7855; }
+.portfolio-nav a { border-color:#bd8c9c; color:#fbe4eb; background:#fff1f411; }
+.category { background:linear-gradient(145deg,#2b2036,#152036); padding:clamp(1.25rem,3.3vw,2.7rem); border-radius:3px; border:1px solid #ac788d80; margin-bottom:2rem; box-shadow:0 10px 30px #080c1929; }
+.category h3 { color:#efbbce; font-size:clamp(1.75rem,3vw,2.45rem); line-height:1.16; border-bottom:1px solid #bd839877; padding-bottom:1rem; }
+.category .category-intro { color:#f3dce6; }
+.product-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); gap:1rem; }
+.product-card { background:linear-gradient(145deg,#fff5f513,#fff5f505); border:1px solid #d79baf52; border-top:2px solid #bd8b9c; padding:1.35rem; border-radius:3px; box-shadow:0 4px 14px #0002; }
+.product-card h4 { font-size:1.45rem; color:#fff3f5; }
+.product-card p { color:#f2e8ef; font-size:.96rem; line-height:1.65; }
+.product-card:hover { transform:translateY(-2px); }
+.category:nth-of-type(even) { background:linear-gradient(145deg,#fff8f5,#f4dce5); border-color:#cd9da9; color:#382133; }
+.category:nth-of-type(even) h3 { color:#6e2445; border-bottom-color:#ba8599; }
+.category:nth-of-type(even) .category-intro { color:#573848; }
+.category:nth-of-type(even) .product-card { background:#fffaf8d9; border-color:#d7a9b5; border-top-color:#b77e88; }
+.category:nth-of-type(even) .product-card h4 { color:#5c2040; }
+.category:nth-of-type(even) .product-card p { color:#493344; }
+[hidden] { display:none!important; }
+.blueprint { padding:0 0 5.5rem; background:linear-gradient(135deg,#121a2e,#281b32 62%,#4d1934); border-top:1px solid #c68f90; border-bottom:1px solid #c68f90; }
+.bridge-art { display:block; max-width:1440px; margin:0 auto 3.5rem; position:relative; border-bottom:1px solid #b77e79; }
+.bridge-art img { max-height:490px; object-fit:cover; object-position:center 50%; }
+.blueprint > :not(.bridge-art) { margin-left:auto; margin-right:auto; max-width:calc(100% - 3rem); }
+.blueprint .blueprint-intro,.blueprint .blueprint-specialized { max-width:min(760px,calc(100% - 3rem)); }
+.blueprint .door-grid { max-width:min(1250px,calc(100% - 3rem)); }
+.door { border-radius:3px; background:linear-gradient(145deg,#f1c2d018,#f1c2d009); border:1px solid #d3a5ab99; box-shadow:inset 0 1px 0 #fbe1da35; }
+.journey { max-width:none; padding:5rem clamp(1.5rem,5vw,5rem); background:radial-gradient(ellipse at 90% 8%,#e4a5c255,transparent 55%),linear-gradient(140deg,#fffbf8,#f4dfe6); color:#362434; }
+.journey > * { max-width:1150px; margin-left:auto; margin-right:auto; }
+.journey .lead { color:#5b3649; }
+.timeline { position:relative; margin:2.4rem auto 0; padding-left:2rem; border-left:2px solid #b76e79; }
+.timeline-item { position:relative; grid-template-columns:minmax(150px,.45fr) 1fr; gap:2rem; padding:1.3rem 1.55rem; margin-bottom:1rem; border:1px solid #c18c9d; border-radius:3px; background:#fffaf9d9; box-shadow:0 6px 17px #852d4210; }
+.timeline-item:last-child { border:1px solid #c18c9d; }
+.timeline-item::before { content:""; position:absolute; left:-2.5rem; top:1.75rem; width:.85rem; height:.85rem; border:2px solid #f7e0d3; border-radius:50%; background:linear-gradient(135deg,#a95770,#e2ae94); box-shadow:0 0 0 1px #a95770; }
+.timeline-label { color:#6b2144; }
+.timeline-item > :not(.timeline-label) { color:#3e2e3c; }
+.contact { max-width:none; background:radial-gradient(ellipse at 50% 110%,#65283f80,transparent 65%),linear-gradient(#12182c,#101322); padding:5rem clamp(1.5rem,5vw,5rem); }
+.contact > div:not(.section-label) > div { box-shadow:0 8px 25px #0003; background:#fff7f5!important; border-color:#bc8b95!important; }
+.contact a { overflow-wrap:anywhere; }
+footer { background:#080e1c; color:#efd5dc; border-top:1px solid #ae7784; }
+@media(max-width:980px){.hero { min-height:0;grid-template-columns:1fr; padding-top:7.5rem;gap:2rem; }.hero-content{max-width:760px;}.hero-art{max-width:850px;width:100%;}.founder-inner{grid-template-columns:1fr;align-items:start;}.founder-photo{width:100%;max-width:580px;margin:auto;}.timeline-item{grid-template-columns:1fr;gap:.4rem;}.bridge-art img{max-height:none;object-fit:contain;}}
+@media(max-width:600px){.hero{padding:2.6rem 1.25rem 2.5rem;gap:1.6rem;}.hero h1{font-size:clamp(3.5rem,13vw,5rem);}.hero-eyebrow{font-size:.7rem;}.hero-ctas{flex-direction:column;}.hero-ctas a{width:100%;}.hero-tagline{margin:1rem 0 1.6rem;}.founder,.ecosystem,.journey,.contact{padding:3.25rem 1.25rem;}.founder-photo{max-width:calc(100% - 14px);}.category{padding:1rem;}.product-card{padding:1.15rem;}.portfolio-search input{max-width:100%;}.bridge-art{margin-bottom:2rem;}.blueprint{padding-bottom:3.25rem;}.timeline{padding-left:1rem;}.timeline-item{padding:1rem;}.timeline-item::before{left:-1.47rem;}.blueprint > :not(.bridge-art){max-width:calc(100% - 2.5rem);}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*,*::before,*::after{transition:none!important;animation:none!important;}}
 </style>
 </head>
 <body>
@@ -331,6 +409,7 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
       <a href="https://buildmyblueprintbbc.com/" class="btn-platform">Unlock My Blueprint <span aria-hidden="true">→</span></a>
     </div>
   </div>
+  <figure class="hero-art"><img src="bbc-marble.webp" alt="Beautifully Brokered lettering embossed in rose gold on midnight navy and burgundy marble" width="1536" height="864" fetchpriority="high"></figure>
 </header>
 
 <section class="founder" id="founder">
@@ -365,6 +444,7 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
   <h2>Where imagination<br>meets architecture.</h2>
   <p class="lead">Beautifully Brokered Consulting, LLC is a founder-led technology, product architecture and innovation company focused on modular, interoperable systems. We design configurable platforms, integrated workflows and role-specific digital experiences that connect people, organizations, information and resources. Our approach combines systems integration, automation, artificial intelligence and instructional design to address real operational needs while preserving continuity across existing environments.</p>
   <p class="portfolio-note">Our multidisciplinary portfolio brings together technology, instructional design, research and emerging innovations. Explore our work and discover opportunities to collaborate, develop and connect.</p>
+  <div class="portfolio-search"><label for="portfolio-search">Find a product or initiative</label><input type="search" id="portfolio-search" placeholder="Search the portfolio…" autocomplete="off"><span id="portfolio-results" role="status" aria-live="polite"></span></div>
   <div class="portfolio-nav" aria-label="Explore portfolio categories">
     <a href="#portfolio-enterprise">Enterprise &amp; Workforce</a>
     <a href="#portfolio-personal">Personal &amp; Family</a>
@@ -517,6 +597,7 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
 </section>
 
 <section class="blueprint" id="blueprint">
+  <figure class="bridge-art"><img src="bbc-bridge.webp" alt="Illuminated rose-gold architectural bridge set against deep navy and plum marble" width="1536" height="864" loading="lazy"></figure>
   <div class="section-label">Build My Blueprint™ · A BBC 365 Ecosystem</div>
   <h2>Welcome to Build My Blueprint™</h2>
   <p class="blueprint-story">A bridge between where you are and what comes next.</p>
@@ -599,5 +680,31 @@ a:focus-visible { outline: 2px solid var(--readable-rose); outline-offset: 4px; 
   Bridging Purpose. Building Possibilities. · EMPOWER. EDUCATE. ELEVATE.
 </footer>
 
+<script>
+(function () {
+  const field = document.getElementById('portfolio-search');
+  const results = document.getElementById('portfolio-results');
+  const categories = [...document.querySelectorAll('.ecosystem .category')];
+  if (!field || !results) return;
+  field.addEventListener('input', function () {
+    const q = field.value.trim().toLowerCase();
+    let shown = 0;
+    categories.forEach(category => {
+      const categoryText = category.querySelector('h3').textContent.toLowerCase();
+      let count = 0;
+      category.querySelectorAll('.product-card').forEach(card => {
+        const okay = !q || (categoryText + ' ' + card.textContent.toLowerCase()).includes(q);
+        card.hidden = !okay;
+        if (okay) { count++; shown++; }
+      });
+      category.hidden = !count;
+    });
+    results.textContent = q ? shown + (shown === 1 ? ' matching item' : ' matching items') : '';
+  });
+  document.querySelectorAll('.portfolio-nav a').forEach(link => link.addEventListener('click', () => {
+    if (field.value) { field.value=''; field.dispatchEvent(new Event('input')); }
+  }));
+})();
+</script>
 </body>
 </html>
